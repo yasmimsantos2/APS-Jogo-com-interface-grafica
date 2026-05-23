@@ -1,0 +1,23 @@
+# Java
+*.class
+
+# Build
+build/
+dist/
+out/
+target/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# JDK local
+oracleJdk-26/
+
+# Logs
+*.log
+
+# Sistema
+Thumbs.db
+.DS_Store
